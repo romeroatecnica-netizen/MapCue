@@ -1,0 +1,1348 @@
+import { TranslationDictionary } from './types';
+
+export const SECONDARY_TRANSLATIONS: Record<'ar' | 'hi' | 'ru' | 'zh' | 'ja', TranslationDictionary> = {
+  ar: {
+    langCode: 'ar',
+    dir: 'rtl',
+    seo: {
+      title: 'MapCue — منشئ خرائط المسارات والمناطق والمحطات التوضيحية',
+      description:
+        'صمم خرائط جمالية للمسارات والفعاليات وأدلة الإقامة في ثوانٍ. اربط خرائط جوجل، اختر طابعاً خيالياً أو تحريرياً، صدّر PNG وشارك الرابط.',
+      howToName: 'كيفية إنشاء خريطة مسار أو لعبة بحث مخصصة باستخدام MapCue',
+      howToDescription:
+        'حوّل المسارات والمناطق والمحطات إلى خرائط توضيحية مع روابط خرائط جوجل وتصدير PNG ومشاركة فورية.',
+    },
+    nav: {
+      builder: 'مصمم الخرائط',
+      workflow: 'كيف يعمل',
+      guide: 'الدليل',
+      faq: 'الأسئلة الشائعة',
+      languageLabel: 'اللغة',
+    },
+    hero: {
+      h1: 'منشئ خرائط المسارات والمناطق والمحطات الجمالية',
+      subtitle:
+        'حوّل طريق عملك اليومي أو لعبة البحث عن الكنز أو دليل الوصول لمكان إقامتك إلى خريطة مصورة خلال دقيقة واحدة — مع روابط خرائط جوجل وتصدير PNG دون خادم.',
+      presetLabel: 'قوالب سريعة',
+      presets: {
+        commuteFantasy: 'طريق العمل (طابع خيالي)',
+        scavengerHunt: 'لعبة بحث ومغامرة',
+        accommodationGuide: 'دليل الإقامة والمنطقة',
+        urbanMeetup: 'منطقة حضرية ونقاط لقاء',
+      },
+    },
+    controls: {
+      themeSection: '1. الطابع البصري للخريطة',
+      themes: {
+        fantasy: { name: 'رق خيالي ملحمي', desc: 'ورق عتيق وبوصلة وتلال ومسارات منقطة' },
+        editorial: { name: 'تحريري حديث', desc: 'خريطة ويب واضحة بألوان النيلي والزمردي' },
+        blueprint: { name: 'مخطط هندسي', desc: 'شبكة تقنية دقيقة وعلامات قياس' },
+        accommodation: { name: 'دليل السفر والإقامة', desc: 'ألوان دافئة ترحيبية للضيوف والسياح' },
+        vintage: { name: 'كلاسيكي عتيق', desc: 'أطلس استكشاف تقليدي بألوان هادئة' },
+      },
+      modeSection: '2. نمط الخريطة',
+      modes: {
+        route: 'مسار خطي',
+        zone: 'منطقة / نطاق',
+        points: 'دليل متعدد النقاط',
+      },
+      detailsSection: '3. تفاصيل الخريطة ومرجع خرائط جوجل',
+      mapTitleLabel: 'عنوان الخريطة',
+      mapSubtitleLabel: 'العنوان الفرعي أو الوصف',
+      zoneLabel: 'اسم المنطقة',
+      distanceLabel: 'المسافة (مثال: 6.4 كم)',
+      durationLabel: 'المدة التقديرية (مثال: 24 دقيقة)',
+      googleMapsLabel: 'مكان أو رابط خرائط جوجل',
+      googleMapsPlaceholder: 'مدينة أو معلم أو رابط https://maps.google.com/...',
+      syncBaseMapBtn: 'مزامنة الخريطة',
+      syncingBtn: 'جارٍ البحث...',
+      fitBoundsBtn: 'احتواء النقاط',
+      zoomInBtn: 'تكبير',
+      zoomOutBtn: 'تصغير',
+      geocodeError: 'تعذر العثور على الموقع. الصق رابط خرائط جوجل يحتوي على @lat,lng أو أدخل الإحداثيات.',
+      openGoogleSearch: 'فتح المكان في خرائط جوجل',
+      openGoogleRoute: 'فتح المسار في خرائط جوجل',
+      layersSection: '4. طبقات المعلومات',
+      layers: {
+        showBaseTiles: 'إظهار خريطة الأساس المصممة',
+        showPath: 'إظهار المسار أو حدود المنطقة',
+        showCompass: 'إظهار وردة البوصلة',
+        showNotes: 'إظهار أرقام المحطات والملاحظات',
+        showMetrics: 'إظهار شارة المسافة والوقت',
+        showLegend: 'إظهار مفتاح الخريطة والمقياس',
+      },
+      stopsSection: '5. المحطات ونقاط التوقف',
+      addStop: 'إضافة نقطة',
+      clickToPlaceHint: 'اختر نقطة ثم انقر فوق معاينة الخريطة لتغيير موقعها.',
+      placingActive: 'انقر على الخريطة لوضع النقطة المحددة',
+      placeOnMapBtn: 'تحديد على الخريطة',
+      stopNameLabel: 'اسم النقطة',
+      stopIconLabel: 'نوع الرمز',
+      stopNoteLabel: 'تلميح أو ملاحظة وصول',
+      stopGoogleRefLabel: 'رابط خرائط جوجل أو الإحداثيات',
+      stopGoogleRefPlaceholder: 'رابط خرائط جوجل أو lat,lng أو اسم المكان',
+      syncStopBtn: 'مزامنة النقطة',
+      openStopInMaps: 'فتح النقطة في خرائط جوجل',
+      stopXLabel: 'أفقي %',
+      stopYLabel: 'عمودي %',
+      moveUp: 'لأعلى',
+      moveDown: 'لأسفل',
+      deleteStop: 'حذف',
+      icons: {
+        start: 'بداية / منزل',
+        checkpoint: 'نقطة تفتيش / لغز',
+        landmark: 'معلم / إقامة',
+        food: 'مقهى / استراحة',
+        goal: 'وجهة / عمل',
+      },
+      storageSection: '6. الحفظ المحلي وملف JSON',
+      saveMapBtn: 'حفظ في المتصفح',
+      savedNotice: 'تم الحفظ محلياً',
+      exportJsonBtn: 'تصدير JSON',
+      importJsonBtn: 'استيراد JSON',
+      resetBtn: 'إعادة تعيين القالب',
+      savedLibraryTitle: 'الخرائط المحفوظة',
+      noSavedMaps: 'لا توجد خرائط محفوظة بعد. احفظ خريطتك الحالية للوصول السريع.',
+      loadBtn: 'تحميل',
+      removeSavedBtn: 'حذف',
+      importError: 'ملف JSON غير صالح لـ MapCue.',
+    },
+    preview: {
+      downloadPng: 'تنزيل PNG',
+      printMap: 'طباعة نظيفة',
+      copyLink: 'نسخ رابط المشاركة',
+      copiedLink: 'تم نسخ الرابط',
+      shareWhatsapp: 'مشاركة عبر واتساب',
+      stopsCountLabel: 'المحطات',
+      distanceMetricLabel: 'المسافة',
+      durationMetricLabel: 'الوقت التقريبي',
+      themeMetricLabel: 'النمط',
+      printSummaryTitle: 'قائمة المحطات وملاحظات المسار',
+      whatsappIntro: 'إليك خريطة المسار هذه المصممة عبر MapCue:',
+    },
+    workflow: {
+      heading: 'كيف يربط MapCue خرائط جوجل بالرسم الخرائطي',
+      subheading: 'رسم حتمي 100% داخل المتصفح دون مفاتيح API مدفوعة.',
+      step1Title: '1. مرجع خرائط جوجل',
+      step1Desc: 'ابحث عن المعالم في خرائط جوجل وأنشئ روابط اتجاهات مباشرة.',
+      step2Title: '2. اختيار الطابع والتعليقات',
+      step2Desc: 'اختر بين الرق الخيالي أو التحريري أو المخطط الهندسي أو دليل الإقامة.',
+      step3Title: '3. تصدير PNG أو مشاركة',
+      step3Desc: 'نزّل صورة PNG عالية الدقة أو اطبعها أو شارك الرابط الدقيق (#m=...).',
+    },
+    editorial: {
+      heading: 'كيف تصمم خريطة مسار أو لعبة بحث أو دليل إقامة احترافي',
+      intro:
+        'تركز تطبيقات الملاحة التقليدية على القيادة فقط وليس على السرد البصري. يجمع MapCue بين الروابط المرجعية لخرائط جوجل والرسم المباشر عبر HTML5 Canvas لإنشاء خرائط جذابة في أقل من دقيقة.',
+      blocks: [
+        {
+          title: 'خمسة أنماط بصرية لكل استخدام',
+          body: 'استخدم نمط الرق الخيالي لتحويل رحلتك اليومية إلى مغامرة، أو النمط التحريري الحديث للجولات الحضرية، أو المخطط الهندسي للمهرجانات، أو دليل السفر لمضيفي الشقق والمنتجعات، أو النمط الكلاسيكي للمسارات التراثية.',
+        },
+        {
+          title: 'استخدام خرائط جوجل كمرجع واقعي مباشر',
+          body: 'أدخل اسم الموقع أو رابط خرائط جوجل للرجوع إليه، مما يتيح لك ولضيوفك فتح الاتجاهات الفعلية بنقرة واحدة مع الحفاظ على جمال خريطتك التوضيحية.',
+        },
+        {
+          title: 'استخدامات عملية: ألعاب البحث والضيافة والفعاليات',
+          body: 'يساعد وضع المنطقة على تحديد نطاق الألعاب والمسابقات مع أدلة مرقمة، بينما يسهّل وضع النقاط المتعددة توضيح مواقف السيارات والمقاهي ونقاط الالتقاء دون رفع أي بيانات إلى خوادم.',
+        },
+        {
+          title: 'تصدير PNG والطباعة والمشاركة عبر واتساب',
+          body: 'احصل على ملف PNG عالي الجودة أو ورقة طباعة نظيفة (@media print) أو رابط (#m=...) يُرسل مباشرة عبر واتساب.',
+        },
+      ],
+      disclaimerTitle: 'إشعار شفافية والخصوصية',
+      disclaimerText:
+        '100% client-side aesthetic route, zone & multi-stop map builder with Google Maps reference links, deterministic canvas rendering, PNG export, and shareable link summary. Educational and creative utility only — not a certified navigation, surveying, or emergency routing system; always verify real-world roads, safety, and access permissions. Never enter private home addresses of third parties, IDs, or passwords. All maps, waypoints, notes, and shared links run locally in your browser without a backend or AI API calls.',
+    },
+    faq: {
+      heading: 'الأسئلة الشائعة',
+      items: [
+        {
+          question: 'هل أحتاج إلى مفتاح Google Maps API؟',
+          answer: 'لا. يتم الرسم محلياً في المتصفح وتفتح الروابط خرائط جوجل القياسية مباشرة.',
+        },
+        {
+          question: 'كيف يعمل رابط المشاركة (#m=...) بدون قاعدة بيانات؟',
+          answer: 'يتم ترميز إعدادات الخريطة والنقاط مباشرة في جزء الرابط #m= لإعادة بنائها محلياً.',
+        },
+        {
+          question: 'هل يمكنني تحريك النقاط على الخريطة بالماوس؟',
+          answer: 'نعم، اضغط على زر التحديد على الخريطة ثم انقر في المكان المطلوب على المعاينة.',
+        },
+        {
+          question: 'هل تحفظ بياناتي على خوادم خارجية؟',
+          answer: 'لا، تبقى في localStorage بالمتصفح فقط. تجنب إدخال عناوين منزلية خاصة بالآخرين.',
+        },
+      ],
+    },
+    affiliate: {
+      heading: 'أدوات مفيدة للرحلات والطباعة',
+      disclosure:
+        'إفصاح الشراكة: بصفتنا شريكاً لبرنامج أمازون (tag: bastelar-21)، قد نحصل على عمولة من المشتريات المؤهلة دون تكلفة إضافية عليك.',
+      viewOnAmazon: 'عرض في أمازون',
+      items: [
+        {
+          title: 'بوصلة ومصباح رأس للمغامرات',
+          desc: 'أدوات عملية لألعاب البحث والمشي الليلي.',
+          query: 'compass headlamp hiking orienteering',
+        },
+        {
+          title: 'دفاتر رحلات وملاحظات ميدانية',
+          desc: 'لتدوين المحطات والأدلة أثناء التنقل.',
+          query: 'travel field notebook pocket',
+        },
+        {
+          title: 'إطارات للخرائط المطبوعة',
+          desc: 'اعرض خرائط PNG المطبوعة بأناقة.',
+          query: 'wood poster frame A3 A4',
+        },
+        {
+          title: 'شواحن متنقلة وحوامل هاتف',
+          desc: 'طاقة مستمرة لاستخدام الخرائط طوال اليوم.',
+          query: 'usb c power bank bike phone mount',
+        },
+      ],
+    },
+    consent: {
+      title: 'تفضيلات ملفات تعريف الارتباط',
+      message:
+        'يحفظ MapCue خرائطك محلياً ويستخدم ملفات تعريف الارتباط من Google AdSense لإبقاء الأداة مجانية.',
+      acceptAll: 'قبول الكل',
+      essentialOnly: 'الأساسية فقط',
+      learnMore: 'سياسة الكوكيز',
+    },
+    footer: {
+      tagline: 'منشئ خرائط المسارات والمناطق التوضيحية محلياً.',
+      copyright: '© 2026 MapCue (mapcue.bastelar.com). جميع الحقوق محفوظة.',
+      cookiePrefs: 'إعدادات الكوكيز',
+      links: {
+        about: 'حول',
+        privacy: 'الخصوصية',
+        cookies: 'الكوكيز',
+        legal: 'إشعار قانوني',
+        contact: 'اتصل بنا',
+      },
+    },
+    legalPages: {
+      about: {
+        title: 'حول MapCue',
+        paragraphs: [
+          'MapCue (https://mapcue.bastelar.com) أداة ويب محلية لتصميم خرائط المسارات والفعاليات وأدلة الإقامة.',
+          'تتم جميع عمليات الرسم والتصدير محلياً في متصفحك دون خادم.',
+        ],
+      },
+      privacy: {
+        title: 'سياسة الخصوصية',
+        paragraphs: [
+          'لا يجمع MapCue بياناتك على خوادم خاصة؛ تبقى المسودات في localStorage فقط.',
+          'الإعلانات (Google AdSense / DoubleClick): يستخدم المعلنون ومنهم Google ملفات تعريف الارتباط لعرض الإعلانات وفق زياراتك السابقة. يمكنك إيقاف التخصيص عبر إعدادات إعلانات Google.',
+        ],
+      },
+      cookies: {
+        title: 'سياسة ملفات تعريف الارتباط',
+        paragraphs: [
+          'يُستخدم التخزين المحلي لحفظ اللغة والموافقة والمسودات.',
+          'عند الموافقة، يستخدم Google AdSense (ca-pub-4319665628083464) ملفات ارتباط إعلانية في مساحات محجوزة.',
+        ],
+      },
+      legal: {
+        title: 'الإشعار القانوني',
+        paragraphs: [
+          'النطاق الرسمي: https://mapcue.bastelar.com.',
+          'الخرائط إرشادية وإبداعية فقط ولا تغني عن أنظمة الملاحة المعتمدة.',
+        ],
+      },
+      contact: {
+        title: 'اتصل بنا',
+        paragraphs: [
+          'للاستفسارات والملاحظات حول MapCue، راسلنا عبر contact@bastelar.com.',
+          'يرجى عدم إرسال بيانات حساسة أو عناوين خاصة بالغير.',
+        ],
+      },
+    },
+    closeLabel: 'إغلاق',
+    canvasStrings: {
+      legendTitle: 'المفتاح',
+      scaleLabel: 'مقياس تقريبي',
+      northLabel: 'ش',
+    },
+  },
+
+  hi: {
+    langCode: 'hi',
+    dir: 'ltr',
+    seo: {
+      title: 'MapCue — रूट, ज़ोन और मल्टी-स्टॉप एस्थेटिक मैप जनरेटर',
+      description:
+        'सेकंडों में सुंदर रूट, खजाना खोज और गेस्टहाउस मैप बनाएं। Google Maps लिंक जोड़ें, फैंटेसी या एडिटोरियल थीम चुनें, PNG डाउनलोड करें और शेयर करें।',
+      howToName: 'MapCue से कस्टम रूट या ट्रेजर हंट मैप कैसे बनाएं',
+      howToDescription:
+        'Google Maps रेफरेंस, PNG एक्सपोर्ट और शेयर करने योग्य लिंक के साथ थीम आधारित नक्शा बनाएं।',
+    },
+    nav: {
+      builder: 'मैप बिल्डर',
+      workflow: 'प्रक्रिया',
+      guide: 'गाइड',
+      faq: 'सवाल-जवाब',
+      languageLabel: 'भाषा',
+    },
+    hero: {
+      h1: 'रूट, ज़ोन और मल्टी-स्टॉप एस्थेटिक मैप जनरेटर',
+      subtitle:
+        'अपने रोज़ाना के सफ़र, आउटडोर खजाना खोज या होमस्टे आगमन गाइड को एक मिनट से भी कम समय में आकर्षक नक्शे में बदलें — Google Maps लिंक और हाई-रेज़ोल्यूशन PNG एक्सपोर्ट के साथ।',
+      presetLabel: 'त्वरित टेम्पलेट',
+      presets: {
+        commuteFantasy: 'ऑफिस रूट (फैंटेसी स्टाइल)',
+        scavengerHunt: 'खजाना खोज / गेम्स',
+        accommodationGuide: 'होटल व स्थानीय गाइड',
+        urbanMeetup: 'शहरी ज़ोन व मीटअप',
+      },
+    },
+    controls: {
+      themeSection: '1. विज़ुअल थीम चुनें',
+      themes: {
+        fantasy: { name: 'फैंटेसी चर्मपत्र', desc: 'प्राचीन कागज़, दिशा सूचक, पहाड़ियाँ और रास्ते' },
+        editorial: { name: 'मॉडर्न एडिटोरियल', desc: 'साफ़ इंडिगो और एमरल्ड वेब मैप स्टाइल' },
+        blueprint: { name: 'ब्लूप्रिंट ग्रिड', desc: 'तकनीकी ड्राफ्टिंग ग्रिड और सटीक मार्कर' },
+        accommodation: { name: 'ट्रैवल व गेस्ट गाइड', desc: 'मेहमानों के लिए गर्म एम्बर रंग' },
+        vintage: { name: 'रेट्रो विंटेज', desc: 'क्लासिक एक्सप्लोरेशन एटलस लुक' },
+      },
+      modeSection: '2. मैप मोड',
+      modes: {
+        route: 'रूट पथ',
+        zone: 'ज़ोन / क्षेत्र',
+        points: 'मल्टी-पॉइंट गाइड',
+      },
+      detailsSection: '3. विवरण और Google Maps लिंक',
+      mapTitleLabel: 'मैप का शीर्षक',
+      mapSubtitleLabel: 'उपशीर्षक या संक्षिप्त विवरण',
+      zoneLabel: 'क्षेत्र / ज़ोन नाम',
+      distanceLabel: 'दूरी (जैसे 6.4 km)',
+      durationLabel: 'समय (जैसे 24 min)',
+      googleMapsLabel: 'Google Maps स्थान या लिंक',
+      googleMapsPlaceholder: 'शहर, स्थान या https://maps.google.com/...',
+      syncBaseMapBtn: 'बेस मैप सिंक करें',
+      syncingBtn: 'खोजा जा रहा है...',
+      fitBoundsBtn: 'सभी स्टॉप फ़िट करें',
+      zoomInBtn: 'ज़ूम इन',
+      zoomOutBtn: 'ज़ूम आउट',
+      geocodeError: 'स्थान नहीं मिला। @lat,lng वाला Google Maps लिंक या निर्देशांक दर्ज करें।',
+      openGoogleSearch: 'Google Maps में स्थान खोलें',
+      openGoogleRoute: 'Google Maps में रूट खोलें',
+      layersSection: '4. कैनवास लेयर विकल्प',
+      layers: {
+        showBaseTiles: 'स्टाइल्ड Google Maps बेस दिखाएं',
+        showPath: 'रास्ता या ज़ोन सीमा दिखाएं',
+        showCompass: 'कम्पास रोज़ दिखाएं',
+        showNotes: 'स्टॉप नंबर व नोट्स दिखाएं',
+        showMetrics: 'दूरी व समय बैज दिखाएं',
+        showLegend: 'लीजेंड और स्केल दिखाएं',
+      },
+      stopsSection: '5. पड़ाव (Waypoints)',
+      addStop: 'स्टॉप जोड़ें',
+      clickToPlaceHint: 'किसी स्टॉप को चुनें और कैनवास पर क्लिक करके उसकी जगह बदलें।',
+      placingActive: 'चुने हुए स्टॉप को रखने के लिए मैप पर क्लिक करें',
+      placeOnMapBtn: 'मैप पर रखें',
+      stopNameLabel: 'स्टॉप का नाम',
+      stopIconLabel: 'आइकन प्रकार',
+      stopNoteLabel: 'संकेत या आगमन नोट',
+      stopGoogleRefLabel: 'Google Maps लिंक या निर्देशांक',
+      stopGoogleRefPlaceholder: 'Google Maps लिंक, lat,lng या स्थान',
+      syncStopBtn: 'लोकेट करें',
+      openStopInMaps: 'Google Maps में देखें',
+      stopXLabel: 'X %',
+      stopYLabel: 'Y %',
+      moveUp: 'ऊपर',
+      moveDown: 'नीचे',
+      deleteStop: 'हटाएं',
+      icons: {
+        start: 'शुरुआत / घर',
+        checkpoint: 'चेकपॉइंट / सुराग',
+        landmark: 'लैंडमार्क / ठहराव',
+        food: 'कैफ़े / भोजन',
+        goal: 'लक्ष्य / ऑफिस',
+      },
+      storageSection: '6. लोकल सेव व JSON बैकअप',
+      saveMapBtn: 'ब्राउज़र में सेव करें',
+      savedNotice: 'लोकल सेव हो गया',
+      exportJsonBtn: 'JSON एक्सपोर्ट',
+      importJsonBtn: 'JSON इम्पोर्ट',
+      resetBtn: 'रीसेट करें',
+      savedLibraryTitle: 'सेव किए गए मैप',
+      noSavedMaps: 'अभी कोई मैप सेव नहीं है। त्वरित एक्सेस के लिए वर्तमान मैप सेव करें।',
+      loadBtn: 'लोड करें',
+      removeSavedBtn: 'हटाएं',
+      importError: 'अमान्य MapCue JSON फ़ाइल।',
+    },
+    preview: {
+      downloadPng: 'PNG डाउनलोड करें',
+      printMap: 'प्रिंट करें',
+      copyLink: 'लिंक कॉपी करें',
+      copiedLink: 'लिंक कॉपी हुआ',
+      shareWhatsapp: 'WhatsApp पर शेयर करें',
+      stopsCountLabel: 'स्टॉप्स',
+      distanceMetricLabel: 'दूरी',
+      durationMetricLabel: 'अनुमानित समय',
+      themeMetricLabel: 'थीम',
+      printSummaryTitle: 'पड़ाव व रूट नोट्स',
+      whatsappIntro: 'MapCue से बनाया गया यह कस्टम रूट मैप देखें:',
+    },
+    workflow: {
+      heading: 'MapCue कैसे Google Maps को इलस्ट्रेटेड मैप से जोड़ता है',
+      subheading: 'बिना किसी पेड API कुंजी या सर्वर के 100% ब्राउज़र रेंडरिंग।',
+      step1Title: '1. Google Maps रेफरेंस',
+      step1Desc: 'असली स्थानों की जांच करें और सीधे मल्टी-स्टॉप रूट लिंक जोड़ें।',
+      step2Title: '2. थीम और नोट्स चुनें',
+      step2Desc: 'फैंटेसी, एडिटोरियल, ब्लूप्रिंट, ट्रैवल गाइड या विंटेज स्टाइल चुनें।',
+      step3Title: '3. PNG, प्रिंट या शेयर',
+      step3Desc: 'क्रिस्टल-क्लियर PNG डाउनलोड करें, प्रिंट करें या #m= लिंक भेजें।',
+    },
+    editorial: {
+      heading: 'कस्टम रूट, ट्रेजर हंट और होमस्टे मैप कैसे बनाएं',
+      intro:
+        'सामान्य नेविगेशन ऐप केवल ड्राइविंग निर्देश देते हैं, कहानी या मेहमाननवाज़ी के लिए नहीं। MapCue ब्राउज़र में ही Google Maps लिंक और सुंदर HTML5 Canvas कार्टोग्राफी को जोड़ता है।',
+      blocks: [
+        {
+          title: 'हर ज़रूरत के लिए पाँच आकर्षक थीम',
+          body: 'दैनिक सफ़र को रोमांचक बनाने के लिए फैंटेसी चर्मपत्र, साफ़ शहरी गाइड के लिए एडिटोरियल, कैंपस व इवेंट प्लान के लिए ब्लूप्रिंट, होमस्टे व रिसॉर्ट्स के लिए वार्म ट्रैवल गाइड और हेरिटेज ट्रेल्स के लिए रेट्रो विंटेज चुनें।',
+        },
+        {
+          title: 'बिना पेड API के Google Maps रेफरेंस',
+          body: 'अपना शहर या Google Maps लिंक डालें ताकि उपयोगकर्ता एक क्लिक में Google Maps पर असली रास्ता खोल सकें, जबकि आपका प्रिंट या शेयर किया गया नक्शा साफ़ रहे।',
+        },
+        {
+          title: 'खजाना खोज, गेम्स और टूरिज़्म के लिए उपयोगी',
+          body: 'ज़ोन मोड से पार्क या इवेंट एरिया को मार्क करें और हर पड़ाव पर सुराग जोड़ें। सारा डेटा केवल आपके ब्राउज़र में रहता है।',
+        },
+        {
+          title: 'PNG डाउनलोड, प्रिंट और WhatsApp शेयरिंग',
+          body: 'उच्च रिज़ॉल्यूशन PNG डाउनलोड करें, विज्ञापन-मुक्त प्रिंट निकालें या #m= लिंक WhatsApp पर तुरंत भेजें।',
+        },
+      ],
+      disclaimerTitle: 'पारदर्शी गोपनीयता व सुरक्षा सूचना',
+      disclaimerText:
+        '100% client-side aesthetic route, zone & multi-stop map builder with Google Maps reference links, deterministic canvas rendering, PNG export, and shareable link summary. Educational and creative utility only — not a certified navigation, surveying, or emergency routing system; always verify real-world roads, safety, and access permissions. Never enter private home addresses of third parties, IDs, or passwords. All maps, waypoints, notes, and shared links run locally in your browser without a backend or AI API calls.',
+    },
+    faq: {
+      heading: 'अक्सर पूछे जाने वाले सवाल',
+      items: [
+        {
+          question: 'क्या इसके लिए Google Maps API कुंजी चाहिए?',
+          answer: 'नहीं, सब कुछ ब्राउज़र कैनवास पर चलता है और मानक Google Maps लिंक खुलते हैं।',
+        },
+        {
+          question: 'बिना सर्वर के शेयर लिंक (#m=...) कैसे काम करता है?',
+          answer: 'मैप का पूरा डेटा URL हैश में एन्कोड रहता है जिसे कोई भी ब्राउज़र में खोल सकता है।',
+        },
+        {
+          question: 'क्या मैं नक्शे पर क्लिक करके स्टॉप की जगह बदल सकता हूँ?',
+          answer: 'हाँ, स्टॉप चुनकर "मैप पर रखें" दबाएं और प्रीव्यू पर क्लिक करें।',
+        },
+        {
+          question: 'क्या मेरा डेटा सर्वर पर सेव होता है?',
+          answer: 'नहीं, यह केवल आपके localStorage में रहता है। दूसरों के निजी घर का पता दर्ज न करें।',
+        },
+      ],
+    },
+    affiliate: {
+      heading: 'आउटडोर रूट और प्रिंटिंग के लिए उपयोगी सामान',
+      disclosure:
+        'एफिलिएट प्रकटीकरण: Amazon एसोसिएट (tag: bastelar-21) के रूप में, योग्य खरीदारी पर हमें बिना किसी अतिरिक्त शुल्क के कमीशन मिल सकता है।',
+      viewOnAmazon: 'Amazon पर देखें',
+      items: [
+        {
+          title: 'ओरिएंटियरिंग कम्पास व हेडलैम्प',
+          desc: 'ट्रेकिंग और आउटडोर गेम्स के लिए उपयोगी।',
+          query: 'compass headlamp hiking',
+        },
+        {
+          title: 'फील्ड व ट्रैवल नोटबुक',
+          desc: 'रास्ते के नोट्स और सुराग लिखने के लिए।',
+          query: 'travel field notebook pocket',
+        },
+        {
+          title: 'प्रिंटेड मैप के लिए फ्रेम',
+          desc: 'अपने PNG मैप को दीवार पर सजाएं।',
+          query: 'wooden frame A3 A4 poster',
+        },
+        {
+          title: 'USB-C पावर बैंक व फोन माउंट',
+          desc: 'सफ़र के दौरान मोबाइल बैटरी बनाए रखें।',
+          query: 'power bank usb c bike phone mount',
+        },
+      ],
+    },
+    consent: {
+      title: 'कुकी और गोपनीयता प्राथमिकताएं',
+      message:
+        'MapCue आपके नक्शे स्थानीय रूप से सेव रखता है और मुफ़्त सेवा के लिए Google AdSense कुकीज़ का उपयोग करता है।',
+      acceptAll: 'सभी स्वीकार करें',
+      essentialOnly: 'केवल आवश्यक',
+      learnMore: 'कुकी नीति',
+    },
+    footer: {
+      tagline: 'रूट, ज़ोन और मल्टी-स्टॉप इलस्ट्रेटेड मैप जनरेटर।',
+      copyright: '© 2026 MapCue (mapcue.bastelar.com). सर्वाधिकार सुरक्षित।',
+      cookiePrefs: 'कुकी सेटिंग्स',
+      links: {
+        about: 'हमारे बारे में',
+        privacy: 'गोपनीयता',
+        cookies: 'कुकीज़',
+        legal: 'कानूनी सूचना',
+        contact: 'संपर्क',
+      },
+    },
+    legalPages: {
+      about: {
+        title: 'MapCue के बारे में',
+        paragraphs: [
+          'MapCue (https://mapcue.bastelar.com) एक 100% क्लाइंट-साइड टूल है जो सुंदर रूट और गाइड मैप बनाता है।',
+          'सभी रेंडरिंग आपके ब्राउज़र में ही होती है।',
+        ],
+      },
+      privacy: {
+        title: 'गोपनीयता नीति',
+        paragraphs: [
+          'हम आपके मैप किसी सर्वर पर संग्रहीत नहीं करते; ड्राफ्ट केवल localStorage में रहते हैं।',
+          'विज्ञापन (Google AdSense / DoubleClick): Google सहित तृतीय-पक्ष विक्रेता पिछली विज़िट के आधार पर विज्ञापन दिखाने के लिए कुकीज़ का उपयोग करते हैं। आप Google विज्ञापन सेटिंग्स से पर्सनलाइज़ेशन बंद कर सकते हैं।',
+        ],
+      },
+      cookies: {
+        title: 'कुकी नीति',
+        paragraphs: [
+          'लोकल स्टोरेज भाषा और सेव किए गए मैप याद रखने के लिए उपयोग होता है।',
+          'स्वीकृति देने पर Google AdSense (ca-pub-4319665628083464) आरक्षित स्थान पर विज्ञापन कुकीज़ उपयोग कर सकता है।',
+        ],
+      },
+      legal: {
+        title: 'कानूनी सूचना',
+        paragraphs: [
+          'आधिकारिक डोमेन: https://mapcue.bastelar.com।',
+          'ये नक्शे केवल रचनात्मक मार्गदर्शन के लिए हैं; वास्तविक सड़कों की जांच स्वयं करें।',
+        ],
+      },
+      contact: {
+        title: 'संपर्क करें',
+        paragraphs: [
+          'सुझाव या प्रश्नों के लिए contact@bastelar.com पर ईमेल करें।',
+          'कृपया संवेदनशील व्यक्तिगत डेटा या दूसरों के निजी पते न भेजें।',
+        ],
+      },
+    },
+    closeLabel: 'बंद करें',
+    canvasStrings: {
+      legendTitle: 'संकेत सूची',
+      scaleLabel: 'अनुमानित पैमाना',
+      northLabel: 'उ',
+    },
+  },
+
+  ru: {
+    langCode: 'ru',
+    dir: 'ltr',
+    seo: {
+      title: 'MapCue — Генератор Эстетичных Карт Маршрутов, Зон и Точек',
+      description:
+        'Создавайте стильные карты маршрутов, квестов и гидов для гостей за минуту. Ссылки на Google Карты, темы фэнтези или чертёж, экспорт PNG и ссылка.',
+      howToName: 'Как создать красивую карту маршрута или квеста в MapCue',
+      howToDescription:
+        'Оформите маршрут, зону или список остановок в иллюстрированную карту со ссылками на Google Карты и экспортом в PNG.',
+    },
+    nav: {
+      builder: 'Конструктор',
+      workflow: 'Как работает',
+      guide: 'Руководство',
+      faq: 'Частые вопросы',
+      languageLabel: 'Язык',
+    },
+    hero: {
+      h1: 'Генератор Эстетичных Карт Маршрутов, Зон и Остановок',
+      subtitle:
+        'Превратите дорогу на работу, уличный квест или памятку для гостей апартаментов в наглядную карту меньше чем за минуту — со ссылками на Google Карты и экспортом PNG без сервера.',
+      presetLabel: 'Быстрые шаблоны',
+      presets: {
+        commuteFantasy: 'Дорога на работу (Фэнтези-пергамент)',
+        scavengerHunt: 'Квест / Поиск сокровищ',
+        accommodationGuide: 'Гид для гостей и туристов',
+        urbanMeetup: 'Городская зона и места встреч',
+      },
+    },
+    controls: {
+      themeSection: '1. Визуальный стиль',
+      themes: {
+        fantasy: { name: 'Пергамент Фэнтези', desc: 'Состаренная бумага, роза ветров, холмы и тропы' },
+        editorial: { name: 'Современный Журнальный', desc: 'Чистая веб-картография в индиго и изумруде' },
+        blueprint: { name: 'Чертёж Blueprint', desc: 'Инженерная сетка и точные метки' },
+        accommodation: { name: 'Гид по размещению', desc: 'Тёплые янтарные тона для гостей отелей' },
+        vintage: { name: 'Ретро Атлас', desc: 'Классическая экспедиционная карта' },
+      },
+      modeSection: '2. Режим карты',
+      modes: {
+        route: 'Маршрут',
+        zone: 'Зона / Область',
+        points: 'Точки на карте',
+      },
+      detailsSection: '3. Описание и ссылка на Google Карты',
+      mapTitleLabel: 'Название карты',
+      mapSubtitleLabel: 'Подзаголовок',
+      zoneLabel: 'Название зоны',
+      distanceLabel: 'Дистанция (напр. 6.4 км)',
+      durationLabel: 'Время (напр. 24 мин)',
+      googleMapsLabel: 'Место или ссылка Google Карт',
+      googleMapsPlaceholder: 'Город, объект или https://maps.google.com/...',
+      syncBaseMapBtn: 'Синхр. основу',
+      syncingBtn: 'Поиск...',
+      fitBoundsBtn: 'По точкам',
+      zoomInBtn: 'Приблизить',
+      zoomOutBtn: 'Отдалить',
+      geocodeError: 'Место не найдено. Вставьте ссылку Google Карт с @lat,lng или введите координаты.',
+      openGoogleSearch: 'Открыть в Google Картах',
+      openGoogleRoute: 'Открыть маршрут в Google Картах',
+      layersSection: '4. Слои на холсте',
+      layers: {
+        showBaseTiles: 'Показать стилизованную подложку карты',
+        showPath: 'Показать линию маршрута или зону',
+        showCompass: 'Показать розу ветров',
+        showNotes: 'Показать номера и заметки точек',
+        showMetrics: 'Показать дистанцию и время',
+        showLegend: 'Показать легенду и масштаб',
+      },
+      stopsSection: '5. Точки и остановки',
+      addStop: 'Добавить точку',
+      clickToPlaceHint: 'Выберите точку и нажмите на карту, чтобы переместить её.',
+      placingActive: 'Нажмите на превью карты для выбора позиции',
+      placeOnMapBtn: 'Указать на карте',
+      stopNameLabel: 'Название точки',
+      stopIconLabel: 'Значок',
+      stopNoteLabel: 'Подсказка или примечание',
+      stopGoogleRefLabel: 'Ссылка Google Карт или координаты',
+      stopGoogleRefPlaceholder: 'URL Google Карт, lat,lng или место',
+      syncStopBtn: 'Найти точку',
+      openStopInMaps: 'Открыть в Google Картах',
+      stopXLabel: 'X %',
+      stopYLabel: 'Y %',
+      moveUp: 'Выше',
+      moveDown: 'Ниже',
+      deleteStop: 'Удалить',
+      icons: {
+        start: 'Старт / Дом',
+        checkpoint: 'Квест / Точка',
+        landmark: 'Ориентир / Жильё',
+        food: 'Кофе / Еда',
+        goal: 'Финиш / Офис',
+      },
+      storageSection: '6. Локальное сохранение и JSON',
+      saveMapBtn: 'Сохранить в браузер',
+      savedNotice: 'Сохранено локально',
+      exportJsonBtn: 'Экспорт JSON',
+      importJsonBtn: 'Импорт JSON',
+      resetBtn: 'Сбросить шаблон',
+      savedLibraryTitle: 'Сохранённые карты',
+      noSavedMaps: 'Пока нет сохранённых карт. Сохраните текущую карту в браузере.',
+      loadBtn: 'Загрузить',
+      removeSavedBtn: 'Удалить',
+      importError: 'Некорректный JSON-файл MapCue.',
+    },
+    preview: {
+      downloadPng: 'Скачать PNG',
+      printMap: 'Печать',
+      copyLink: 'Копировать ссылку',
+      copiedLink: 'Ссылка скопирована',
+      shareWhatsapp: 'Отправить в WhatsApp',
+      stopsCountLabel: 'Точек',
+      distanceMetricLabel: 'Дистанция',
+      durationMetricLabel: 'Время',
+      themeMetricLabel: 'Стиль',
+      printSummaryTitle: 'Список точек и заметок маршрута',
+      whatsappIntro: 'Посмотри эту карту маршрута, созданную в MapCue:',
+    },
+    workflow: {
+      heading: 'Как MapCue объединяет Google Карты и иллюстрацию',
+      subheading: 'Детерминированный рендеринг в браузере без платных API-ключей.',
+      step1Title: '1. Ссылка на Google Карты',
+      step1Desc: 'Сверьте реальные ориентиры и привяжите прямой маршрут по точкам.',
+      step2Title: '2. Выбор стиля и заметок',
+      step2Desc: 'Фэнтези-пергамент, журнальный стиль, чертёж, гид для гостей или винтаж.',
+      step3Title: '3. PNG, печать и ссылка',
+      step3Desc: 'Скачайте PNG высокого разрешения, распечатайте или отправьте ссылку #m=.',
+    },
+    editorial: {
+      heading: 'Как создать эстетичную карту маршрута, квеста или путеводителя',
+      intro:
+        'Обычные навигаторы созданы для водителей, а не для красивых схем и гостеприимства. MapCue объединяет прямые ссылки на Google Карты и рисование на HTML5 Canvas прямо в браузере.',
+      blocks: [
+        {
+          title: 'Пять художественных стилей картографии',
+          body: 'Превратите ежедневную поездку в карту в стиле Средиземья, оформите прогулку в чистом журнальном виде, сделайте инженерный чертёж для фестиваля или тёплый гид для постояльцев загородного дома.',
+        },
+        {
+          title: 'Интеграция с Google Картами без ключей API',
+          body: 'Укажите название места или ссылку Google Карт. Гости смогут в один клик открыть реальную навигацию, сохранив вашу стильную схему на экране или на бумаге.',
+        },
+        {
+          title: 'Квесты, мероприятия и памятки для гостей',
+          body: 'Режим зоны выделяет территорию игры с подсказками на этапах, а многоточечный гид показывает парковки, кафе и вход. Все данные остаются локально в браузере.',
+        },
+        {
+          title: 'Экспорт PNG, печать и отправка в WhatsApp',
+          body: 'Скачайте чёткий PNG, распечатайте чистый лист маршрута (@media print) или поделитесь точным состоянием карты через #m= в WhatsApp.',
+        },
+      ],
+      disclaimerTitle: 'Уведомление о конфиденциальности и точности',
+      disclaimerText:
+        '100% client-side aesthetic route, zone & multi-stop map builder with Google Maps reference links, deterministic canvas rendering, PNG export, and shareable link summary. Educational and creative utility only — not a certified navigation, surveying, or emergency routing system; always verify real-world roads, safety, and access permissions. Never enter private home addresses of third parties, IDs, or passwords. All maps, waypoints, notes, and shared links run locally in your browser without a backend or AI API calls.',
+    },
+    faq: {
+      heading: 'Частые вопросы',
+      items: [
+        {
+          question: 'Нужен ли платный API-ключ Google Карт?',
+          answer: 'Нет. Карта рисуется локально на Canvas, а кнопки открывают обычные ссылки Google Карт.',
+        },
+        {
+          question: 'Как работает ссылка (#m=...) без сервера?',
+          answer: 'Все параметры и точки карты кодируются прямо в хэш URL и восстанавливаются на устройстве получателя.',
+        },
+        {
+          question: 'Можно ли двигать точки кликом по карте?',
+          answer: 'Да, нажмите «Указать на карте» и кликните в нужном месте холста.',
+        },
+        {
+          question: 'Передаются ли мои маршруты на сервер?',
+          answer: 'Нет, черновики хранятся только в вашем localStorage. Не вводите чужие частные адреса.',
+        },
+      ],
+    },
+    affiliate: {
+      heading: 'Полезное снаряжение для маршрутов и печати',
+      disclosure:
+        'Партнёрское уведомление: Как участник программы Amazon (тег: bastelar-21), мы можем получать комиссию с покупок без доплаты для вас.',
+      viewOnAmazon: 'Смотреть на Amazon',
+      items: [
+        {
+          title: 'Компасы и налобные фонари',
+          desc: 'Для ориентирования и вечерних квестов на природе.',
+          query: 'compass headlamp hiking',
+        },
+        {
+          title: 'Полевые блокноты путешественника',
+          desc: 'Удобны для заметок, подсказок и зарисовок.',
+          query: 'travel field notebook pocket',
+        },
+        {
+          title: 'Рамки для печатных карт',
+          desc: 'Оформите распечатанные PNG-карты в интерьер.',
+          query: 'wooden poster frame A3 A4',
+        },
+        {
+          title: 'Пауэрбанки USB-C и велодержатели',
+          desc: 'Надёжная работа смартфона в дороге.',
+          query: 'usb c power bank bike phone mount',
+        },
+      ],
+    },
+    consent: {
+      title: 'Настройки файлов cookie',
+      message:
+        'MapCue хранит карты локально и использует cookie Google AdSense для поддержки бесплатного сервиса.',
+      acceptAll: 'Принять все',
+      essentialOnly: 'Только необходимые',
+      learnMore: 'Политика cookie',
+    },
+    footer: {
+      tagline: 'Локальный конструктор иллюстрированных карт маршрутов и зон.',
+      copyright: '© 2026 MapCue (mapcue.bastelar.com). Все права защищены.',
+      cookiePrefs: 'Настройки cookie',
+      links: {
+        about: 'О сервисе',
+        privacy: 'Конфиденциальность',
+        cookies: 'Cookies',
+        legal: 'Правовая информация',
+        contact: 'Контакты',
+      },
+    },
+    legalPages: {
+      about: {
+        title: 'О сервисе MapCue',
+        paragraphs: [
+          'MapCue (https://mapcue.bastelar.com) — полностью клиентский веб-инструмент для создания стилизованных карт маршрутов, квестов и путеводителей.',
+          'Вся графика генерируется локально в браузере без серверной части.',
+        ],
+      },
+      privacy: {
+        title: 'Политика конфиденциальности',
+        paragraphs: [
+          'Мы не собираем и не храним ваши карты на серверах — данные остаются в localStorage.',
+          'Реклама (Google AdSense / DoubleClick): Сторонние поставщики, включая Google, используют файлы cookie для показа объявлений с учётом предыдущих посещений. Персонализацию можно отключить в настройках рекламы Google.',
+        ],
+      },
+      cookies: {
+        title: 'Политика использования cookie',
+        paragraphs: [
+          'Локальное хранилище используется для языка, настроек согласия и ваших карт.',
+          'При согласии Google AdSense (ca-pub-4319665628083464) использует рекламные cookie в зарезервированных блоках без сдвига макета.',
+        ],
+      },
+      legal: {
+        title: 'Правовая информация',
+        paragraphs: [
+          'Официальный домен: https://mapcue.bastelar.com.',
+          'Создаваемые карты носят справочно-творческий характер и не заменяют сертифицированную навигацию.',
+        ],
+      },
+      contact: {
+        title: 'Контакты',
+        paragraphs: [
+          'По вопросам работы MapCue обращайтесь по адресу contact@bastelar.com.',
+          'Не отправляйте пароли, документы и частные адреса третьих лиц.',
+        ],
+      },
+    },
+    closeLabel: 'Закрыть',
+    canvasStrings: {
+      legendTitle: 'ЛЕГЕНДА',
+      scaleLabel: 'ПРИБЛ. МАСШТАБ',
+      northLabel: 'С',
+    },
+  },
+
+  zh: {
+    langCode: 'zh',
+    dir: 'ltr',
+    seo: {
+      title: 'MapCue — 高颜值路线、区域与多站点手绘风地图生成器',
+      description:
+        '一分钟内生成奇幻羊皮纸、现代编辑、蓝图或民宿导览风格地图。支持 Google Maps 参考链接、高清 PNG 导出与无服务器链接分享。',
+      howToName: '如何使用 MapCue 制作自定义主题路线或寻宝地图',
+      howToDescription:
+        '结合 Google Maps 路线参考与本地 Canvas 确定性绘图，制作可导出 PNG 并分享的精美地图。',
+    },
+    nav: {
+      builder: '地图制作',
+      workflow: '工作流程',
+      guide: '制作指南',
+      faq: '常见问题',
+      languageLabel: '语言',
+    },
+    hero: {
+      h1: '主题路线、区域与多站点插画地图生成器',
+      subtitle:
+        '一分钟内将每日通勤、户外寻宝活动或民宿入住指引转化为精美主题地图，支持 Google Maps 直达链接、高清 PNG 导出与本地分享，无需后台服务器。',
+      presetLabel: '快速预设',
+      presets: {
+        commuteFantasy: '通勤路线（奇幻中土风格）',
+        scavengerHunt: '户外寻宝 / 打卡活动',
+        accommodationGuide: '民宿与周边导览',
+        urbanMeetup: '城市区域与聚会集合点',
+      },
+    },
+    controls: {
+      themeSection: '1. 选择地图视觉风格',
+      themes: {
+        fantasy: { name: '奇幻羊皮纸', desc: '复古纸纹、罗盘玫瑰、山丘与虚线小径' },
+        editorial: { name: '现代编辑风', desc: '清爽靛蓝与祖母绿网页制图' },
+        blueprint: { name: '建筑蓝图', desc: '精密网格线与工程标尺风格' },
+        accommodation: { name: '温暖住宿导览', desc: '适合酒店、民宿与旅居指南的琥珀色调' },
+        vintage: { name: '复古探险图集', desc: '经典橄榄与石榴红双色印刷质感' },
+      },
+      modeSection: '2. 地图模式',
+      modes: {
+        route: '路线轨迹',
+        zone: '区域范围',
+        points: '多点导览',
+      },
+      detailsSection: '3. 地图信息与 Google Maps 参考',
+      mapTitleLabel: '地图标题',
+      mapSubtitleLabel: '副标题或路线简介',
+      zoneLabel: '区域标签',
+      distanceLabel: '参考距离（如 6.4 km）',
+      durationLabel: '参考时长（如 24 min）',
+      googleMapsLabel: 'Google Maps 地点或链接',
+      googleMapsPlaceholder: '城市、地标或 https://maps.google.com/...',
+      syncBaseMapBtn: '同步底图位置',
+      syncingBtn: '定位中...',
+      fitBoundsBtn: '适配全部站点',
+      zoomInBtn: '放大',
+      zoomOutBtn: '缩小',
+      geocodeError: '未找到坐标。请粘贴含 @lat,lng 的 Google Maps 链接或输入经纬度。',
+      openGoogleSearch: '在 Google Maps 中查看地点',
+      openGoogleRoute: '在 Google Maps 中打开多点路线',
+      layersSection: '4. 画布显示图层',
+      layers: {
+        showBaseTiles: '显示风格化真实地理底图',
+        showPath: '显示路线轨迹或区域边界',
+        showCompass: '显示指北罗盘',
+        showNotes: '显示站点编号与备注',
+        showMetrics: '显示距离与时长徽章',
+        showLegend: '显示图例与比例尺',
+      },
+      stopsSection: '5. 途经点与站点设置',
+      addStop: '添加站点',
+      clickToPlaceHint: '选中站点后，点击右侧地图预览任意位置即可调整坐标。',
+      placingActive: '点击地图预览以放置当前站点',
+      placeOnMapBtn: '在图上定位',
+      stopNameLabel: '站点名称',
+      stopIconLabel: '图标类型',
+      stopNoteLabel: '线索提示或到达说明',
+      stopGoogleRefLabel: '站点 Google Maps 链接或坐标',
+      stopGoogleRefPlaceholder: 'Google Maps 链接、经纬度或地名',
+      syncStopBtn: '同步位置',
+      openStopInMaps: '在 Google Maps 查看',
+      stopXLabel: 'X %',
+      stopYLabel: 'Y %',
+      moveUp: '上移',
+      moveDown: '下移',
+      deleteStop: '删除',
+      icons: {
+        start: '起点 / 家',
+        checkpoint: '关卡 / 线索',
+        landmark: '地标 / 住宿',
+        food: '咖啡 / 餐饮',
+        goal: '终点 / 公司',
+      },
+      storageSection: '6. 浏览器本地保存与 JSON',
+      saveMapBtn: '保存到本地',
+      savedNotice: '已保存至本地',
+      exportJsonBtn: '导出 JSON',
+      importJsonBtn: '导入 JSON',
+      resetBtn: '重置预设',
+      savedLibraryTitle: '本地已保存的地图',
+      noSavedMaps: '暂无保存的地图。点击保存即可在浏览器中快速备份。',
+      loadBtn: '载入',
+      removeSavedBtn: '删除',
+      importError: 'MapCue JSON 文件格式无效。',
+    },
+    preview: {
+      downloadPng: '下载高清 PNG',
+      printMap: '干净打印',
+      copyLink: '复制分享链接',
+      copiedLink: '链接已复制',
+      shareWhatsapp: '分享到 WhatsApp',
+      stopsCountLabel: '站点数',
+      distanceMetricLabel: '距离',
+      durationMetricLabel: '预计时间',
+      themeMetricLabel: '风格',
+      printSummaryTitle: '站点清单与路线备注',
+      whatsappIntro: '分享一张用 MapCue 制作的主题路线地图：',
+    },
+    workflow: {
+      heading: 'MapCue 如何结合 Google Maps 与插画制图',
+      subheading: '100% 浏览器端确定性绘制，无需付费 API 密钥或后台服务器。',
+      step1Title: '1. 关联 Google Maps',
+      step1Desc: '参考真实地点并一键生成多站点 Google Maps 导航链接。',
+      step2Title: '2. 定制主题与注释',
+      step2Desc: '自由切换奇幻羊皮纸、现代编辑、蓝图、住宿导览或复古风格。',
+      step3Title: '3. 导出 PNG 或链接分享',
+      step3Desc: '保存高清 PNG、打印路线单页，或通过 #m= 链接直接分享。',
+    },
+    editorial: {
+      heading: '如何制作路线图、户外寻宝图或民宿入住导览地图',
+      intro:
+        '传统导航软件只提供逐向驾驶指令，缺乏视觉美感与故事性。MapCue 将 Google Maps 实用参考与 HTML5 Canvas 本地插画制图结合，让您在一分钟内完成高颜值地图。',
+      blocks: [
+        {
+          title: '五种风格主题满足不同场景',
+          body: '使用奇幻羊皮纸为日常通勤增添冒险仪式感；现代编辑风适合城市漫步指南；建筑蓝图适合校园或音乐节场地；温暖住宿导览专为民宿与酒店设计；复古探险图集适合人文徒步路线。',
+        },
+        {
+          title: '无需 API 密钥即可连接 Google Maps',
+          body: '输入地点名称或粘贴 Google Maps 链接，访客即可一键跳转查看真实街景与多点路线，同时保持您的导览画面整洁清晰。',
+        },
+        {
+          title: '适用场景：团队寻宝、民宿迎宾与活动指引',
+          body: '区域模式可框定活动公园与关卡编号，多点模式适合标记停车位、早餐店与集合点，所有操作均在本地浏览器完成。',
+        },
+        {
+          title: '高清 PNG 导出、打印排版与 WhatsApp 分享',
+          body: '一键下载 1200×750 以上高清 PNG，支持无广告整洁打印（@media print），并可将完整状态编码进 #m= 链接快速分享。',
+        },
+      ],
+      disclaimerTitle: '本地运行与安全免责声明',
+      disclaimerText:
+        '100% client-side aesthetic route, zone & multi-stop map builder with Google Maps reference links, deterministic canvas rendering, PNG export, and shareable link summary. Educational and creative utility only — not a certified navigation, surveying, or emergency routing system; always verify real-world roads, safety, and access permissions. Never enter private home addresses of third parties, IDs, or passwords. All maps, waypoints, notes, and shared links run locally in your browser without a backend or AI API calls.',
+    },
+    faq: {
+      heading: '常见问题解答',
+      items: [
+        {
+          question: '使用 MapCue 需要 Google Maps API 密钥吗？',
+          answer: '不需要。地图完全在本地 Canvas 渲染，按钮直接打开标准 Google Maps 网页链接。',
+        },
+        {
+          question: '没有服务器，分享链接 (#m=...) 是如何工作的？',
+          answer: '所有地图样式、标题与站点数据都编码在网址哈希中，打开链接即可在本地还原。',
+        },
+        {
+          question: '可以直接在地图上点击调整站点位置吗？',
+          answer: '可以。点击“在图上定位”按钮后，直接在右侧画布预览上点击即可移动。',
+        },
+        {
+          question: '我的地图数据会上传到云端吗？',
+          answer: '不会。草稿仅保存在您的浏览器 localStorage 中。请勿输入他人私人住址或敏感信息。',
+        },
+      ],
+    },
+    affiliate: {
+      heading: '户外路线与打印周边推荐',
+      disclosure:
+        '联盟披露：作为亚马逊联盟成员（tag: bastelar-21），我们可能从符合条件的购买中获得佣金，您无需支付额外费用。',
+      viewOnAmazon: '前往亚马逊查看',
+      items: [
+        {
+          title: '定向指南针与头灯',
+          desc: '户外寻宝与徒步活动的实用装备。',
+          query: 'compass headlamp hiking',
+        },
+        {
+          title: '旅行手账与野外笔记本',
+          desc: '随时记录路线灵感与打卡线索。',
+          query: 'travel field notebook pocket',
+        },
+        {
+          title: '地图装饰画框',
+          desc: '将导出的 PNG 主题地图打印装裱。',
+          query: 'wooden poster frame A3 A4',
+        },
+        {
+          title: 'USB-C 移动电源与手机支架',
+          desc: '保障骑行与全天出行时的导航续航。',
+          query: 'usb c power bank bike phone mount',
+        },
+      ],
+    },
+    consent: {
+      title: 'Cookie 与隐私偏好',
+      message:
+        'MapCue 仅在浏览器本地保存您的地图，并使用 Google AdSense Cookie 以维持免费服务。',
+      acceptAll: '全部接受',
+      essentialOnly: '仅必要项',
+      learnMore: 'Cookie 政策',
+    },
+    footer: {
+      tagline: '纯前端确定性路线、区域与多站点插画地图生成器。',
+      copyright: '© 2026 MapCue (mapcue.bastelar.com). 保留所有权利。',
+      cookiePrefs: 'Cookie 设置',
+      links: {
+        about: '关于我们',
+        privacy: '隐私政策',
+        cookies: 'Cookie 政策',
+        legal: '法律声明',
+        contact: '联系我们',
+      },
+    },
+    legalPages: {
+      about: {
+        title: '关于 MapCue',
+        paragraphs: [
+          'MapCue (https://mapcue.bastelar.com) 是一款纯浏览器端静态工具，用于快速制作高颜值路线、寻宝及住宿指南地图。',
+          '所有绘图与导出均在本地完成，不依赖外部 AI 或数据库。',
+        ],
+      },
+      privacy: {
+        title: '隐私政策',
+        paragraphs: [
+          'MapCue 不设后台服务器存储您的地图内容，数据仅存于您的 localStorage。',
+          '广告服务（Google AdSense / DoubleClick）：包括 Google 在内的第三方供应商会使用 Cookie 根据过往访问记录投放广告。您可通过 Google 广告设置停用个性化广告。',
+        ],
+      },
+      cookies: {
+        title: 'Cookie 政策',
+        paragraphs: [
+          '本地存储用于记住语言偏好、同意状态及地图草稿。',
+          '若您接受全部 Cookie，Google AdSense (ca-pub-4319665628083464) 将在预留广告位使用广告 Cookie。',
+        ],
+      },
+      legal: {
+        title: '法律声明',
+        paragraphs: [
+          '官方域名：https://mapcue.bastelar.com。',
+          '生成地图仅供创意展示与路线参考，不作为专业测绘或应急导航依据。',
+        ],
+      },
+      contact: {
+        title: '联系我们',
+        paragraphs: [
+          '如需反馈问题或咨询合作，请联系 contact@bastelar.com。',
+          '请勿发送个人敏感证件或他人私人家庭住址。',
+        ],
+      },
+    },
+    closeLabel: '关闭',
+    canvasStrings: {
+      legendTitle: '图例',
+      scaleLabel: '参考比例',
+      northLabel: '北',
+    },
+  },
+
+  ja: {
+    langCode: 'ja',
+    dir: 'ltr',
+    seo: {
+      title: 'MapCue — おしゃれなルート・エリア・拠点マップ作成ジェネレーター',
+      description:
+        '通勤ルート、スタンプラリー、宿泊案内マップを1分で作成。Googleマップ連携、ファンタジー風や設計図風テーマ、高画質PNG保存、URL共有に対応。',
+      howToName: 'MapCueでイラスト風ルートマップや案内図を作る方法',
+      howToDescription:
+        'Googleマップの参照リンクとHTML5 Canvas描画を組み合わせて、PNG保存・印刷・共有できるマップを作成します。',
+    },
+    nav: {
+      builder: 'マップ作成',
+      workflow: '仕組み',
+      guide: 'ガイド',
+      faq: 'よくある質問',
+      languageLabel: '言語',
+    },
+    hero: {
+      h1: 'ルート・エリア・多拠点おしゃれマップジェネレーター',
+      subtitle:
+        '毎日の通勤路、屋外の宝探しイベント、宿泊施設の周辺案内を1分以内でイラスト風マップに変換。Googleマップへの直接リンクや高解像度PNG保存に完全ローカル対応。',
+      presetLabel: 'クイックテンプレート',
+      presets: {
+        commuteFantasy: '通勤ルート（ファンタジー羊皮紙風）',
+        scavengerHunt: '宝探し / スタンプラリー',
+        accommodationGuide: '宿泊施設＆周辺ガイド',
+        urbanMeetup: '市街エリア＆集合スポット',
+      },
+    },
+    controls: {
+      themeSection: '1. マップのビジュアルテーマ',
+      themes: {
+        fantasy: { name: 'ファンタジー羊皮紙', desc: '古紙の質感、方位磁針、丘陵と点線ルート' },
+        editorial: { name: 'クリーン・エディトリアル', desc: '見やすいインディゴ＆エメラルド配色' },
+        blueprint: { name: 'ブループリント設計図', desc: '方眼グリッドと製図マーカー風デザイン' },
+        accommodation: { name: '温かみのある宿泊ガイド', desc: 'ホテルや民泊のゲスト案内に最適な琥珀色' },
+        vintage: { name: 'レトロ・ヴィンテージ', desc: 'クラシックな探検地図帳スタイル' },
+      },
+      modeSection: '2. マップモード',
+      modes: {
+        route: 'ルート経路',
+        zone: 'エリア / ゾーン',
+        points: 'スポット案内図',
+      },
+      detailsSection: '3. マップ情報とGoogleマップ連携',
+      mapTitleLabel: 'マップタイトル',
+      mapSubtitleLabel: 'サブタイトル・概要',
+      zoneLabel: 'エリア名ラベル',
+      distanceLabel: '目安距離（例: 6.4 km）',
+      durationLabel: '目安時間（例: 24 分）',
+      googleMapsLabel: 'Googleマップの場所またはURL',
+      googleMapsPlaceholder: '地名、ランドマーク、または https://maps.google.com/...',
+      syncBaseMapBtn: 'ベース地図を同期',
+      syncingBtn: '検索中...',
+      fitBoundsBtn: '全スポット表示',
+      zoomInBtn: '拡大',
+      zoomOutBtn: '縮小',
+      geocodeError: '座標が見つかりませんでした。@lat,lng を含む Google マップ URL または緯度経度を入力してください。',
+      openGoogleSearch: 'Googleマップで場所を開く',
+      openGoogleRoute: 'Googleマップで経路を開く',
+      layersSection: '4. 表示レイヤー設定',
+      layers: {
+        showBaseTiles: 'スタイル適用済みベース地図を表示',
+        showPath: 'ルート線・エリア枠を表示',
+        showCompass: '方位記号（コンパス）を表示',
+        showNotes: '番号とメモを表示',
+        showMetrics: '距離・時間バッジを表示',
+        showLegend: '凡例と縮尺バーを表示',
+      },
+      stopsSection: '5. 経由地・スポット編集',
+      addStop: 'スポットを追加',
+      clickToPlaceHint: 'スポットを選択して右のマッププレビューをクリックすると位置を変更できます。',
+      placingActive: 'マップ上をクリックして配置',
+      placeOnMapBtn: 'マップ上で配置',
+      stopNameLabel: 'スポット名',
+      stopIconLabel: 'アイコン種別',
+      stopNoteLabel: 'ヒントまたは案内メモ',
+      stopGoogleRefLabel: 'GoogleマップURLまたは緯度経度',
+      stopGoogleRefPlaceholder: 'GoogleマップURL、緯度経度、または地名',
+      syncStopBtn: '位置同期',
+      openStopInMaps: 'Googleマップで開く',
+      stopXLabel: 'X %',
+      stopYLabel: 'Y %',
+      moveUp: '上へ',
+      moveDown: '下へ',
+      deleteStop: '削除',
+      icons: {
+        start: '出発 / 自宅',
+        checkpoint: 'チェックポイント',
+        landmark: '施設 / 宿泊先',
+        food: 'カフェ / 食事',
+        goal: '目的地 / 職場',
+      },
+      storageSection: '6. ローカル保存＆JSONバックアップ',
+      saveMapBtn: 'ブラウザに保存',
+      savedNotice: 'ローカルに保存しました',
+      exportJsonBtn: 'JSON書き出し',
+      importJsonBtn: 'JSON読み込み',
+      resetBtn: 'リセット',
+      savedLibraryTitle: '保存済みマップ一覧',
+      noSavedMaps: '保存されたマップはありません。現在のマップをブラウザに保存できます。',
+      loadBtn: '読み込む',
+      removeSavedBtn: '削除',
+      importError: 'MapCue用の有効なJSONファイルではありません。',
+    },
+    preview: {
+      downloadPng: 'PNG画像を保存',
+      printMap: 'きれいに印刷',
+      copyLink: '共有リンクをコピー',
+      copiedLink: 'コピーしました',
+      shareWhatsapp: 'WhatsAppで共有',
+      stopsCountLabel: '拠点数',
+      distanceMetricLabel: '距離',
+      durationMetricLabel: '所要時間',
+      themeMetricLabel: 'テーマ',
+      printSummaryTitle: 'スポット一覧とルートメモ',
+      whatsappIntro: 'MapCueで作成したカスタムルートマップはこちら：',
+    },
+    workflow: {
+      heading: 'Googleマップとイラスト地図をつなぐ仕組み',
+      subheading: '有料APIキーやサーバー不要の100%ブラウザ完結レンダリング。',
+      step1Title: '1. Googleマップで参照',
+      step1Desc: '実際のスポットを確認し、経由地リンクをそのまま紐付けます。',
+      step2Title: '2. スタイルとメモを設定',
+      step2Desc: '羊皮紙風、設計図、宿泊ガイドなど5種類のスタイルから選択できます。',
+      step3Title: '3. PNG保存・印刷・共有',
+      step3Desc: '高画質PNG出力、広告なしの印刷、#m=共有リンクの発行が可能です。',
+    },
+    editorial: {
+      heading: 'テーマ別のルート・宝探し・宿泊案内マップの作り方',
+      intro:
+        '通常のナビアプリは運転案内には便利ですが、イベントの楽しさや宿泊施設のおもてなしを伝えるには無機質です。MapCueはGoogleマップの正確な参照リンクとHTML5 Canvasによるイラスト地図を融合し、誰でも1分で見やすい案内図を作れます。',
+      blocks: [
+        {
+          title: '5つのビジュアル美学で雰囲気を演出',
+          body: '通勤ルートを冒険地図に変える「ファンタジー羊皮紙」、街歩きに最適な「クリーン・エディトリアル」、会場図に合う「ブループリント」、民泊や旅館向けの「宿泊ガイド」、味わい深い「レトロ・ヴィンテージ」を瞬時に切り替えられます。',
+        },
+        {
+          title: 'APIキー不要のGoogleマップ直接連携',
+          body: '地名やGoogleマップのURLを入力しておけば、閲覧者はワンクリックでGoogleマップの経路案内を開けます。',
+        },
+        {
+          title: 'イベント・宝探し・民泊ウェルカムガイドに最適',
+          body: 'ゾーンモードで公園や街区を囲み、各チェックポイントに謎解きメモを追加できます。すべてブラウザ内で完結するため外部送信はありません。',
+        },
+        {
+          title: 'PNGダウンロード・印刷・URLハッシュ共有',
+          body: '高解像度PNGの保存、@media printによるクリーンな印刷、#m=リンクによる即時共有に対応しています。',
+        },
+      ],
+      disclaimerTitle: 'プライバシーとご利用上の注意',
+      disclaimerText:
+        '100% client-side aesthetic route, zone & multi-stop map builder with Google Maps reference links, deterministic canvas rendering, PNG export, and shareable link summary. Educational and creative utility only — not a certified navigation, surveying, or emergency routing system; always verify real-world roads, safety, and access permissions. Never enter private home addresses of third parties, IDs, or passwords. All maps, waypoints, notes, and shared links run locally in your browser without a backend or AI API calls.',
+    },
+    faq: {
+      heading: 'よくある質問',
+      items: [
+        {
+          question: 'Google Maps APIキーの取得は必要ですか？',
+          answer: '不要です。描画はローカルのCanvasで行い、通常のGoogleマップリンクを生成します。',
+        },
+        {
+          question: 'サーバーなしで共有リンク（#m=...）が動く理由は？',
+          answer: 'テーマや全スポットの情報をURLハッシュ内に直接エンコードしているためです。',
+        },
+        {
+          question: 'マップをクリックしてピンを動かせますか？',
+          answer: 'はい。「マップ上で配置」を押してからプレビュー上をクリックするだけで移動できます。',
+        },
+        {
+          question: '入力したルート情報は保存されますか？',
+          answer: 'ご自身のブラウザのlocalStorageにのみ保存されます。第三者の個人宅住所などは入力しないでください。',
+        },
+      ],
+    },
+    affiliate: {
+      heading: 'お出かけ・地図印刷に便利なアイテム',
+      disclosure:
+        'アフィリエイト開示：Amazonアソシエイト（タグ: bastelar-21）として、適格販売により収入を得る場合があります。',
+      viewOnAmazon: 'Amazonで見る',
+      items: [
+        {
+          title: 'コンパス＆ヘッドライト',
+          desc: '屋外イベントやハイキングに役立つ基本装備。',
+          query: 'compass headlamp hiking',
+        },
+        {
+          title: 'フィールドノート・旅の手帳',
+          desc: 'チェックポイントや旅のメモ書きに便利です。',
+          query: 'travel field notebook pocket',
+        },
+        {
+          title: '地図ポスター用フレーム',
+          desc: '書き出したPNGマップを印刷して飾れます。',
+          query: 'wooden poster frame A3 A4',
+        },
+        {
+          title: 'USB-Cモバイルバッテリー＆スマホホルダー',
+          desc: 'サイクリングや終日の街歩きでもバッテリー安心。',
+          query: 'usb c power bank bike phone mount',
+        },
+      ],
+    },
+    consent: {
+      title: 'Cookieとプライバシー設定',
+      message:
+        'MapCueはマップをローカル保存し、無料運営のためGoogle AdSenseのCookieを使用します。',
+      acceptAll: 'すべて許可',
+      essentialOnly: '必須のみ',
+      learnMore: 'Cookieポリシー',
+    },
+    footer: {
+      tagline: 'ローカル完結型イラストルート・エリアマップジェネレーター。',
+      copyright: '© 2026 MapCue (mapcue.bastelar.com). All rights reserved.',
+      cookiePrefs: 'Cookie設定',
+      links: {
+        about: '概要',
+        privacy: 'プライバシー',
+        cookies: 'Cookie',
+        legal: '法的表記',
+        contact: 'お問い合わせ',
+      },
+    },
+    legalPages: {
+      about: {
+        title: 'MapCueについて',
+        paragraphs: [
+          'MapCue (https://mapcue.bastelar.com) は、ルート案内やイベント地図を素早く美しく作成できるクライアントサイドWebアプリです。',
+          'すべての描画処理はお使いのブラウザ内で完結します。',
+        ],
+      },
+      privacy: {
+        title: 'プライバシーポリシー',
+        paragraphs: [
+          '当サイトはサーバー側にマップデータを保存しません。下書きはlocalStorageに保存されます。',
+          '広告配信（Google AdSense / DoubleClick）：Googleを含む第三者配信事業者はCookieを使用して過去のアクセス情報に基づく広告を配信します。Google広告設定からパーソナライズ広告を無効にできます。',
+        ],
+      },
+      cookies: {
+        title: 'Cookieポリシー',
+        paragraphs: [
+          'localStorageは言語設定・同意状況・ローカル保存マップの保持に使用されます。',
+          '同意いただいた場合、Google AdSense (ca-pub-4319665628083464) が予約枠内で広告Cookieを使用します。',
+        ],
+      },
+      legal: {
+        title: '法的表記',
+        paragraphs: [
+          '公式ドメイン：https://mapcue.bastelar.com。',
+          '生成されるマップは視覚的参考用であり、公式な測量・ナビゲーション機器の代替ではありません。',
+        ],
+      },
+      contact: {
+        title: 'お問い合わせ',
+        paragraphs: [
+          'MapCueに関するご連絡は contact@bastelar.com までお送りください。',
+          '個人情報や第三者のプライベート住所などは送信しないでください。',
+        ],
+      },
+    },
+    closeLabel: '閉じる',
+    canvasStrings: {
+      legendTitle: '凡例',
+      scaleLabel: '概算縮尺',
+      northLabel: '北',
+    },
+  },
+};

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MapCue — Aesthetic Route, Zone &amp; Multi-Stop Map Generator</title>
+    <meta
+      name="description"
+      content="Create custom aesthetic route, scavenger hunt, and accommodation maps in seconds. Link Google Maps waypoints, pick fantasy or editorial themes, export high-res PNG, and share."
+    />
+    <link rel="canonical" href="https://mapcue.bastelar.com/" />
+    <link rel="alternate" hreflang="x-default" href="https://mapcue.bastelar.com/" />
+    <link rel="alternate" hreflang="en" href="https://mapcue.bastelar.com/" />
+    <link rel="alternate" hreflang="es" href="https://mapcue.bastelar.com/?lang=es" />
+    <link rel="alternate" hreflang="fr" href="https://mapcue.bastelar.com/?lang=fr" />
+    <link rel="alternate" hreflang="de" href="https://mapcue.bastelar.com/?lang=de" />
+    <link rel="alternate" hreflang="pt" href="https://mapcue.bastelar.com/?lang=pt" />
+    <link rel="alternate" hreflang="ar" href="https://mapcue.bastelar.com/?lang=ar" />
+    <link rel="alternate" hreflang="hi" href="https://mapcue.bastelar.com/?lang=hi" />
+    <link rel="alternate" hreflang="ru" href="https://mapcue.bastelar.com/?lang=ru" />
+    <link rel="alternate" hreflang="zh" href="https://mapcue.bastelar.com/?lang=zh" />
+    <link rel="alternate" hreflang="ja" href="https://mapcue.bastelar.com/?lang=ja" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="MapCue" />
+    <meta property="og:url" content="https://mapcue.bastelar.com/" />
+    <meta property="og:title" content="MapCue — Aesthetic Route, Zone &amp; Multi-Stop Map Generator" />
+    <meta
+      property="og:description"
+      content="Design themed commute, scavenger hunt, and hospitality guide maps with Google Maps links, deterministic canvas rendering, PNG export, and shareable links."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="MapCue — Aesthetic Route, Zone &amp; Multi-Stop Map Generator" />
+    <meta
+      name="twitter:description"
+      content="Design themed commute, scavenger hunt, and hospitality guide maps with Google Maps links, deterministic canvas rendering, PNG export, and shareable links."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4319665628083464" crossorigin="anonymous"></script>
+
+    <script id="mapcue-jsonld" type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "MapCue",
+            "url": "https://mapcue.bastelar.com/",
+            "applicationCategory": "DesignApplication",
+            "operatingSystem": "All",
+            "inLanguage": "en",
+            "description": "100% client-side aesthetic route, zone, and multi-stop map generator with Google Maps reference links, deterministic HTML5 Canvas rendering, high-resolution PNG export, print layout, and shareable links.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "HowTo",
+            "name": "How to make a custom aesthetic route or scavenger hunt map with MapCue",
+            "description": "Turn a Google Maps route, zone, or list of stops into a stylized illustrated map in under a minute.",
+            "step": [
+              {
+                "@type": "HowToStep",
+                "name": "Choose a preset and visual aesthetic",
+                "text": "Pick a starting template such as Fantasy Commute, Outdoor Scavenger Hunt, or Accommodation Guide, then choose Fantasy Parchment, Clean Editorial, Blueprint, Warm Accommodation, or Retro Vintage."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Add stops, notes, and Google Maps links",
+                "text": "Edit waypoint labels, icons, short clues or arrival notes, approximate distance and duration, and connect a Google Maps reference search or multi-stop directions link."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Export PNG, print, or share by link",
+                "text": "Download a crisp high-resolution PNG image, print a clean itinerary sheet, or share the exact interactive map via URL hash or WhatsApp."
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Does MapCue send my map data or waypoints to a server?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. MapCue runs 100% client-side in your browser. Your maps are saved locally in localStorage and shared links encode the map state directly in the URL hash (#m=...)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How does MapCue work with Google Maps?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "You can paste a Google Maps place or route link for reference and launch direct Google Maps search or multi-stop directions links from your waypoints without heavy embeds or paid API keys."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-[#F8FAFC] text-slate-900 antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "MapCue",
+  "description": "Aesthetic route, zone & multi-stop map generator with Google Maps reference links, deterministic canvas rendering, PNG export, and shareable links.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
